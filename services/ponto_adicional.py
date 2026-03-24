@@ -4,7 +4,7 @@ from .utils import informações_extras
 def ponto_adicional():
     st.title('Ponto Adicional')
 
-    contato = st.text_input('Contato:'.upper(), placeholder='Contato do cliente', key='contato_ponto_adicional')
+    contato = st.text_input('Contato:'.upper(), placeholder='Contato do cliente')
     contato = f'Contato: {contato}\n' if contato != '' else contato
 
     taxa = st.radio(
@@ -26,7 +26,7 @@ def ponto_adicional():
         f'{taxa_texto}\n\n'
     )
 
-    if extras != '':
+    if extras:
         atendimento += f'Informações extras:\n{extras}\n\n'
 
     atendimento += 'Ciente que a equipe responsável entrará em contato para realizar o agendamento.'
