@@ -17,4 +17,3 @@ def informações_extras(id:str):
         extras = ''
 
     return extras
-        
