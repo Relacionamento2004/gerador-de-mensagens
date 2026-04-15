@@ -5,7 +5,7 @@ from services.ponto_adicional     import ponto_adicional
 st.set_page_config(
     page_title='Gerador de mensagens'
 )
-tab1, tab2 = st.tabs(["Mudança de Endereço", "Ponto adicional"])
+tab1, tab2 = st.tabs(['Mudança de Endereço', 'Ponto adicional'])
 
 with tab1:
     mudança_de_endereço()
