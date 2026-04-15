@@ -1,5 +1,5 @@
 import streamlit as st
-from .utils import informações_extras, local_atendimento, copy_button
+from .utils import informações_extras, local_atendimento
 
 def ponto_adicional():
     st.title('Ponto Adicional')

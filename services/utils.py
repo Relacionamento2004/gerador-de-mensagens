@@ -1,5 +1,4 @@
 import streamlit as st
-from pyperclip import copy
 
 def informações_extras(id:str):
     informações_extras = st.radio(
@@ -35,6 +34,3 @@ def local_atendimento(id:str):
     local_atendimento += '.' if '.' not in local_atendimento else ''
 
     return local_atendimento
-
-def copy_button(content:str):
-    copy(content)

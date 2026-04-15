@@ -1,5 +1,5 @@
 import streamlit as st
-from .utils import informações_extras, local_atendimento, copy_button
+from .utils import informações_extras, local_atendimento
 
 def mudança_de_endereço():
     st.title('Mudança de endereço')
